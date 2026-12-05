@@ -392,7 +392,7 @@ table.cmp th{font-family:var(--body);font-weight:700}
         <p>My experience spans Mars rover robotics, CubeSat assembly and integration, underwater robotics research and optics automation. I lead the mechanical design of my rover team's 6-DOF manipulator arm, am the build and integration engineer for UMD's first CubeSat with NASA Goddard, designed a dolphin-inspired underwater vehicle and its CFD study, and built a Python tool at Johns Hopkins APL that cut laser tuning time by more than 98%.</p>
         <p>I am most interested in space hardware, robotics, defense and aerospace systems, and manufacturing.</p>
       </div>
-      <p class="updated-line">Last updated December 4, 2026</p>
+      <p class="updated-line">Last updated December 5, 2026</p>
     </div>
   </div>
   <p class="notice"><b>Note on confidentiality:</b> All images and details on this site are approved for public release. Work with Team V.A.A.C.E., TERP RAPTOR, and Johns Hopkins APL is covered by non-disclosure agreements (NDAs) and ITAR export-control rules, so those projects show only partial information, and in-depth images of my work may not be shown.</p>
@@ -1094,14 +1094,14 @@ table.cmp th{font-family:var(--body);font-weight:700}
       </div>
       <div class="dwg"><b>ASME drawings</b>SolidWorks · Ansys · Excel</div>
     </div>
-    <div class="whr"><div><h4>What</h4><ul><li>A built-up wood I-beam that carries <b>1,000–2,500 lb</b> at the highest strength-to-weight ratio in asymmetric 3-point bending.</li><li>Predicted failure loads in flexure, wood shear and glue shear must land <b>within 20%</b> of each other.</li></ul></div><div><h4>How</h4><ul><li>Own the <b>SolidWorks</b> CAD and a 2-sheet ASME-style drawing set that doubles as the cut list.</li><li>Team hand calculations on <b>5 failure modes</b>.</li><li>A 6-body <b>Ansys</b> model with spring-based bonded glue contacts, plus an attempted cohesive-zone debonding model.</li></ul></div><div><h4>Result</h4><ul><li>FEA matched hand calculations within <b>1–6%</b>.</li><li>Top glue-line shear governs at <b>≈ 1,770 lbf</b>; predicted failure range 730–1,770 lbf.</li><li>Built and <b>load-tested to failure</b> on Nov 20, 2026.</li></ul></div></div>
+    <div class="whr"><div><h4>What</h4><ul><li>A built-up wood I-beam that carries <b>1,000–2,500 lb</b> at the highest strength-to-weight ratio in asymmetric 3-point bending.</li><li>Predicted failure loads in flexure, wood shear and glue shear must land <b>within 20%</b> of each other.</li></ul></div><div><h4>How</h4><ul><li>Own the <b>SolidWorks</b> CAD and a 2-sheet ASME-style drawing set that doubles as the cut list.</li><li>Team hand calculations on <b>5 failure modes</b>.</li><li>A 6-body <b>Ansys</b> model with spring-based bonded glue contacts, plus an attempted cohesive-zone debonding model.</li></ul></div><div><h4>Result</h4><ul><li>FEA matched hand calculations within <b>1–6%</b>.</li><li>Top glue-line shear governs at <b>≈ 1,770 lbf</b>; predicted failure range 730–1,770 lbf.</li><li>Load-tested Nov 20, 2026: failed at <b>949 lb</b> in combined bottom-glue / web shear, inside the 730–1,770 lbf predicted range.</li></ul></div></div>
     <div class="sheet-body">
       <p class="summary">I own the <b>CAD, FEA and engineering drawings</b> for my team's entry in a design competition: a <b>built-up wooden I-beam</b> that must carry a load in the 1,000–2,500 lb range with the <b>highest strength-to-weight ratio</b>, tested in asymmetric 3-point bending (20 in span, load 12 in from the left support) to failure or 3,000 lb. The predicted failure loads in flexure, wood shear and glue shear had to land within 20% of each other.</p>
       <div class="callouts">
         <div><div class="label">Drawing set</div><div class="k">2 sheets, ASME-style, ANSI B, third-angle, inch</div></div>
         <div><div class="label">Final design</div><div class="k">#1 pine I-section, 2.125 × 1.250 × 22 in, ≈ 0.4 lb</div></div>
         <div><div class="label">Predicted failure</div><div class="k">Top glue-line shear at ≈ 1,770 lbf</div></div>
-        <div><div class="label">Status</div><div class="k">Built and load-tested to failure, Nov 20, 2026</div></div>
+        <div><div class="label">Tested failure</div><div class="k">949 lb, bottom glue / web shear (Nov 20, 2026)</div></div>
       </div>
 
       <p class="sub">Engineering drawings</p>
@@ -1193,7 +1193,35 @@ table.cmp th{font-family:var(--body);font-weight:700}
           <figcaption><b>Load test to failure.</b> Asymmetric 3-point bending, Nov 20, 2026.<span class="print-only"> Video at jinshengcao.github.io.</span></figcaption>
         </figure>
       </div>
-      <p class="obj"><span class="label">Tested</span><br>Built Nov 3–13 and <b>load-tested to failure on Nov 20, 2026</b>. Next: compare the measured failure load and failure mode with the predictions.</p>
+      <p class="obj"><span class="label">Tested</span><br>Built Nov 3–13 and <b>load-tested to failure on Nov 20, 2026</b>.</p>
+
+      <p class="sub">Test results vs. predictions</p>
+      <p class="summary" style="margin:0">The beam failed at <b>949 lb</b>, in combined <b>wood and glue shear along the bottom flange-to-web joint</b>, on the short 8 in side between the load and the support. That is <b>46% below</b> the team's beam-theory prediction of 1,770 lb, but inside my FEA-based range of 730–1,770 lbf, which expected glue cracking to start next to the load before the full beam-theory load. Results from our team's testing summary report (Dec 4, 2026).</p>
+      <div style="overflow-x:auto">
+        <table class="cmp">
+          <thead><tr><th>Quantity</th><th>Predicted</th><th>Tested</th></tr></thead>
+          <tbody>
+            <tr><td><b>Failure load</b></td><td>1,770 lb (top glue line)</td><td><b>949 lb</b></td></tr>
+            <tr><td>Failure mode</td><td>Top glue-line shear</td><td>Bottom glue + web shear, flange-to-web joint</td></tr>
+            <tr><td>Failure location</td><td>Short (8 in) side of the span</td><td>Short (8 in) side, between load and support</td></tr>
+            <tr><td>Beam weight</td><td>0.44 lb</td><td>0.515 lb</td></tr>
+            <tr><td>Strength-to-weight ratio</td><td>3,997.74</td><td>1,842.72</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callouts">
+        <div><div class="label">Tested failure load</div><div class="k">949 lb</div></div>
+        <div><div class="label">vs. beam theory</div><div class="k">46% below 1,770 lb</div></div>
+        <div><div class="label">vs. my FEA range</div><div class="k">Inside 730–1,770 lbf</div></div>
+        <div><div class="label">Location</div><div class="k">Short 8 in side, as predicted</div></div>
+      </div>
+      <ul class="pts">
+        <li><b>Why it failed early:</b> the pine was weaker in places and not uniform as the calculations assumed, so the wood fibers sheared once the glue started to.</li>
+        <li><b>Glue strength assumption:</b> the calculations used the <b>mean</b> glue shear strength; the lower end of its range should have been used to cover glue variability.</li>
+        <li><b>Build quality:</b> slightly angled clamps and imperfect web-to-flange alignment were not accounted for and reduce strength.</li>
+        <li><b>Weight:</b> the beam weighed 0.515 lb instead of 0.44 lb, mostly from the shims left out of the weight estimate, which lowered the strength-to-weight ratio further.</li>
+      </ul>
+      <p class="obj"><span class="label">Lessons and recommendations</span><br>Use a <b>stronger wood glue</b> to cut the risk of glue shear, try <b>red oak</b> for the flanges or web to raise glue-joint shear strength, design with <b>lower-bound material strengths</b>, and improve the build with <b>even clamping pressure</b> and neat, even glue lines.</p>
       <div class="specs"><span class="chip">SolidWorks</span><span class="chip">Ansys Mechanical 2026 R1</span><span class="chip">Excel</span></div>
     </div>
   </article>
@@ -1341,7 +1369,7 @@ table.cmp th{font-family:var(--body);font-weight:700}
 </div>
 <footer class="site-foot">
   <span>All images on this site have been reviewed and approved for public viewing.</span>
-  <span>Jin Sheng Cao · jshengcao@gmail.com · Last updated December 4, 2026</span>
+  <span>Jin Sheng Cao · jshengcao@gmail.com · Last updated December 5, 2026</span>
 </footer>
 <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Enlarged image">
   <button type="button" id="lbClose">Close ✕</button>
