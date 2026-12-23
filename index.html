@@ -442,7 +442,7 @@ table.cmp th{font-family:var(--body);font-weight:700}
     <div class="intro-text">
       <h2 class="name">Jin Sheng Cao</h2>
       <h3 class="subtitle">Mechanical Engineering @ University of Maryland</h3>
-      <h3 class="subtitle">B.S. expected May 2029 · GPA 3.83</h3>
+      <h3 class="subtitle">B.S. expected May 2029 · GPA 3.83 · Dean's List (2025–2026)</h3>
       <h3 class="subtitle">Incoming NASA Pathways Intern · NASA Langley Research Center · Starting January 2027</h3>
       <p class="tagline">Designing, analyzing and building robotic and space hardware, from a Mars rover arm to UMD's first CubeSat.</p>
       <p class="emo">📍 Bowie, MD · University of Maryland, College Park · U.S. Citizen</p>
@@ -475,7 +475,7 @@ table.cmp th{font-family:var(--body);font-weight:700}
       </div>
       <div class="dwg"><b>R@M-ARM</b>Onshape · Ansys FEA</div>
     </div>
-    <div class="whr"><div><h4>What</h4><ul><li>Design and build a <b>1050 mm, 6-DOF manipulator arm</b> for the University Rover Challenge and the Canadian International Rover Challenge (CIRC).</li><li>Lead a team of <b>20+ engineers</b> from requirements and PDR through fabrication and test.</li><li>The gripper must hold the <b>5 kg CIRC payload</b> without breaking.</li></ul></div><div><h4>How</h4><ul><li>Designed <b>CF-nylon linkages</b> with stepper-driven joints, bearings and encoders in Onshape, with GD&amp;T drawings and BOMs.</li><li>Pioneered <b>Ansys FEA</b> for the team: stall, payload and thermal load cases, each validated by hand calculations.</li><li>Fabricated with 3D printing, waterjet cutting, sheet metal, band sawing, drilling and tapping.</li><li>Presented and defended design decisions at reviews for <b>50+ students, faculty and industry engineers</b>.</li></ul></div><div><h4>Result</h4><ul><li>Successful competition demo in one year; <b>top 20 of 27</b> at CIRC, ahead of every other first-year team.</li><li>FEA caught a crank failure (<b>SF 0.53</b>) and drove a redesign to <b>SF 3.3</b>, cutting raw material cost <b>15%</b>.</li><li>Gripper holds the 5 kg payload at <b>SF 3.7</b>; the manufacture version adds rubber pads, steel gears and a button-pressing actuator.</li></ul></div></div>
+    <div class="whr"><div><h4>What</h4><ul><li>Design and build a <b>1050 mm, 6-DOF manipulator arm</b> for the University Rover Challenge and the Canadian International Rover Challenge (CIRC).</li><li>Lead a team of <b>20+ engineers</b> from requirements and PDR through fabrication and test.</li><li>The gripper must hold the <b>5 kg CIRC payload</b> without breaking.</li></ul></div><div><h4>How</h4><ul><li>Designed <b>PC-CF linkages</b> with stepper-driven joints, bearings and encoders in Onshape, with GD&amp;T drawings and BOMs.</li><li>Pioneered <b>Ansys FEA</b> for the team: stall, payload and thermal load cases, each validated by hand calculations.</li><li>Fabricated with 3D printing, waterjet cutting, sheet metal, band sawing, drilling and tapping.</li><li>Presented and defended design decisions at reviews for <b>50+ students, faculty and industry engineers</b>.</li></ul></div><div><h4>Result</h4><ul><li>Successful competition demo in one year; <b>top 20 of 27</b> at CIRC, ahead of every other first-year team.</li><li>FEA caught a crank failure (<b>SF 0.53</b>) and drove a redesign to <b>SF 3.3</b>, cutting raw material cost <b>15%</b>.</li><li>Gripper holds the 5 kg payload at <b>SF 3.7</b> (PLA-CF version); the manufacture version adds rubber pads, steel gears and a button-pressing actuator.</li></ul></div></div>
     <div class="sheet-body">
       <p class="summary">I <b>lead a team of 20+ engineers</b> through requirements, PDR, design, fabrication and test of the rover's <b>1050 mm, 6-DOF manipulator arm</b> and science payload, taking them <b>from zero to a successful competition demo in one year</b>. I <b>present and defend our design decisions at design reviews</b> to 50+ students, faculty and industry engineers. After a successful demo in the team's debut competition, we <b>placed top 20 of 27 and finished ahead of every other first-year team</b>.</p>
       <p class="obj"><span class="label">Objective</span><br>Design and manufacture a 6-degree-of-freedom manipulator arm for the University Rover Challenge (URC) and the Canadian International Rover Challenge (CIRC).</p>
@@ -530,7 +530,7 @@ table.cmp th{font-family:var(--body);font-weight:700}
       <p class="sub">"Grippy McGee" gripper FEA in Ansys Mechanical · Oct 2026</p>
       <div style="display:grid;gap:14px;min-width:0">
           <p class="obj" style="margin:0"><span class="label">My first FEA project · independent</span><br>A <b>static structural analysis</b> of the arm's gripper at <b>servo stall</b> in <b>Ansys Workbench/Mechanical 2026 R1</b>. A DS3240 servo drives a 15T pinion and two counter-rotating 60T gears, which turn cranks in a <b>parallelogram four-bar</b> so the TPU-padded jaws stay parallel as they close. The goal: hold the <b>5 kg CIRC payload</b> without breaking.</p>
-          <p class="summary" style="margin:0">The first analysis showed the PLA-CF cranks <b>would fail (SF 0.53)</b>. That drove a redesign, and the corrected CAD now reaches <b>SF 3.3</b> and <b>meets the 5 kg requirement</b>.</p>
+          <p class="summary" style="margin:0">The first analysis showed the PLA-CF cranks <b>would fail (SF 0.53)</b>. That drove a redesign, and the corrected CAD now reaches <b>SF 3.3</b> and <b>meets the 5 kg requirement</b>. These results are for the PLA-CF version. The printed parts are now PC-CF, and the analysis has not been rerun for it.</p>
         </div>
 
       <p class="sub">Before and after: the FEA drove the redesign</p>
@@ -677,7 +677,8 @@ table.cmp th{font-family:var(--body);font-weight:700}
         <li><b>Validated:</b> a hand calculation for a sunlit plate cooled on both faces gives ΔT = 900 / (2 × 22) ≈ 20 °C, or ~60 °C on a 40 °C day, versus 60–65 °C in the FEA. Dropping every temperature input by 16 °C dropped every result by exactly 16.0 °C, confirming the linear model.</li>
         <li><b>Modeling choice:</b> a full nonlinear radiation boundary stalled in pre-processing, so I linearized radiation as h_rad = 4εσT³ ≈ 7 W/m²·K, which is accurate over the 20–80 °C range.</li>
         <li><b>Finding:</b> on a hot, sunny day the sunlit load-carrying parts (cranks, rockers, top plate and top jaw plates) <b>exceed PLA-CF's HDT</b> and could creep while gripping at stall. On a typical day PLA-CF works, but with little margin.</li>
-        <li><b>Recommendations:</b> reprint those parts in a <b>higher-temperature filament</b> (PETG-CF, ASA-CF or nylon-CF, checking each HDT against ~65 °C), use a light color or reflective cover on top surfaces, and keep the gripper shaded between tasks.</li>
+        <li><b>Design change:</b> after this result I changed the printed parts from PLA-CF to <b>PC-CF</b>, which withstands the 65.6 °C hot-day peak.</li>
+        <li><b>Recommendations:</b> use a light color or reflective cover on top surfaces, and keep the gripper shaded between tasks.</li>
         <li><b>Limitations:</b> steady state, constant material properties and no thermal-stress coupling. A natural next step is importing these temperatures into Case 1.</li>
       </ul>
 
@@ -692,7 +693,7 @@ table.cmp th{font-family:var(--body);font-weight:700}
           </tbody>
         </table>
       </div>
-      <p class="obj" style="margin:0"><span class="label">Next design revision</span><br>Stiffen and tie the jaw plates together, add grippier pads, upgrade the 15T pinion, and reprint the sunlit load-carrying parts in a higher-temperature filament.</p>
+      <p class="obj" style="margin:0"><span class="label">Next design revision</span><br>Stiffen and tie the jaw plates together, add grippier pads, upgrade the 15T pinion, and rerun the three load cases with PC-CF properties.</p>
 
       <p class="sub">Manufacture version of the gripper</p>
       <div class="split" style="align-items:center">
@@ -769,9 +770,9 @@ table.cmp th{font-family:var(--body);font-weight:700}
         </figure>
       </div>
       <ul class="pts">
-        <li><b>Designed CF-nylon arm linkages</b> with stepper-driven joints, bearings and encoders, and a <b>servo gripper with a 1:4 gear train</b> using DFM, producing <b>detailed part and assembly drawings</b> with <b>GD&amp;T and BOMs</b> in Onshape.</li>
+        <li><b>Designed PC-CF arm linkages</b> with stepper-driven joints, bearings and encoders, and a <b>servo gripper with a 1:4 gear train</b> using DFM, producing <b>detailed part and assembly drawings</b> with <b>GD&amp;T and BOMs</b> in Onshape.</li>
         <li><b>Integrated high-torque motors, position sensors, controllers and the camera</b> into the mechanical structure, and <b>owned the linkage design and fabrication schedule</b>.</li>
-        <li><b>Pioneered Ansys FEA for the team</b>, running static structural and thermal analysis on 3 load cases validated by hand calculations; caught a <b>crank failure (SF 0.53)</b> and drove a redesign to <b>SF 3.3</b> that cut raw material cost 15%, and confirmed the gripper holds the <b>5 kg max payload at SF 3.7</b> (see the Grippy McGee analysis above).</li>
+        <li><b>Pioneered Ansys FEA for the team</b>, running static structural and thermal analysis on 3 load cases validated by hand calculations; caught a <b>crank failure (SF 0.53)</b> and drove a redesign to <b>SF 3.3</b> that cut raw material cost 15%, and confirmed the gripper holds the <b>5 kg max payload at SF 3.7</b> (PLA-CF version; see the Grippy McGee analysis above).</li>
         <li>Fabricated with <b>3D printing, waterjet cutting, sheet metal, band sawing, drilling and tapping</b>, and assembled the arm linkages and grippers with root-cause analysis on each prototype.</li>
       </ul>
       <div class="specs"><span class="chip">Onshape</span><span class="chip">Ansys FEA</span><span class="chip">GD&amp;T</span><span class="chip">DFM</span><span class="chip">Gear design</span><span class="chip">TPU / PLA printing</span><span class="chip">Machining</span><span class="chip">Sheet metal</span></div>
@@ -1073,6 +1074,7 @@ table.cmp th{font-family:var(--body);font-weight:700}
           <li><b>Owned the mechanical design and assembly of the Y-axis subsystem</b> of the robotic skin in Fusion 360, enabling successful subsystem prototype testing.</li>
           <li><b>Unified sub-assemblies from a 20-person team into the full aerobot CAD assembly</b>, guiding teammates through design fixes and flagging build errors early, and <b>verified the final assembly</b>, clearing it for <b>Ansys Mechanical analysis</b> and NASA L'SPACE reviews.</li>
           <li><b>Final model complete.</b> I am now setting up the <b>Ansys FEA workflow for the robotic skin system (RSS)</b> so it is ready to run as soon as mission objectives are locked: choosing tools, simplifying the geometry, setting mesh standards with a <b>convergence study</b>, building a <b>materials library</b>, choosing the analysis types, checking the setup against a <b>hand calculation or benchmark</b>, and building a <b>results and margins report template</b>. Loads and boundary conditions stay as placeholders until the objectives are set.</li>
+          <li><b>Competing in The Horizons Challenge (Cohort B)</b> as a mechanical engineer on a 5-person group from Team V.A.A.C.E. It is a NASA-partnered, multidisciplinary student needs-finding competition run by xFoundry. In progress, no result yet.</li>
         </ul>
         <div class="press"><div class="label">Team site</div><a href="https://www.teamvaace.com/" target="_blank" rel="noopener"><b>teamvaace.com</b><span>www.teamvaace.com</span></a></div>
         <div class="specs"><span class="chip">Fusion 360</span><span class="chip">Assembly integration</span></div>
@@ -1474,7 +1476,7 @@ table.cmp th{font-family:var(--body);font-weight:700}
   <div class="skills">
     <div><div class="label">CAD &amp; analysis</div><p>SolidWorks (CSWA), Onshape, Fusion 360, Creo, Ansys Mechanical (FEA), stress and thermal analysis, hand calculations, GD&amp;T (ASME Y14.5), tolerance analysis, DFM, mechanism design</p></div>
     <div><div class="label">Systems &amp; test</div><p>Requirements, PDR and design reviews, AI&amp;T, verification test planning, TVAC and vibration test planning, FRACAS, RCCA, BOMs, MBSE (learning)</p></div>
-    <div><div class="label">Manufacturing &amp; programming</div><p>3D printing (PLA, TPU, CF-nylon), rapid prototyping, sheet metal, waterjet, laser cutting, Python, MATLAB, C++, Arduino, Excel</p></div>
+    <div><div class="label">Manufacturing &amp; programming</div><p>3D printing (PLA, TPU, PC-CF), rapid prototyping, sheet metal, waterjet, laser cutting, Python, MATLAB, C++, Arduino, Excel</p></div>
   </div>
 </section>
 </div>
